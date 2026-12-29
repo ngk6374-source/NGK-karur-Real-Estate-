@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="ta" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NGK Karur Real Estate | கரூர் மற்றும் சுற்றுவட்டாரப் பகுதிகள்</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Tamil & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        tamil: ['"Noto Sans Tamil"', 'Inter', 'sans-serif'],
+                        sans: ['Inter', '"Noto Sans Tamil"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065f46',
+                            900: '#064e3b',
+                            950: '#022c22',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Sans Tamil', 'Inter', sans-serif;
+        }
+        .hero-pattern {
+            background-color: #064e3b;
+            background-image: radial-gradient(rgba(245, 158, 11, 0.12) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-800 selection:text-white">
+
+    <!-- Top Info Bar -->
+    <div class="bg-brand-950 text-emerald-100 text-xs sm:text-sm py-2 px-4 hidden sm:block">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center gap-4">
+                <a href="tel:6379828150" class="hover:text-gold-400 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-gold-400"></i> +91 63798 28150
+                </a>
+                <a href="mailto:ngkpropertyconsultant@gmail.com" class="hover:text-gold-400 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-envelope text-gold-400"></i> ngkpropertyconsultant@gmail.com
+                </a>
+            </div>
+            <div class="flex items-center gap-1.5">
+                <i class="fa-solid fa-location-dot text-gold-400"></i>
+                <span>கரூர் மற்றும் சுற்றுவட்டாரப் பகுதிகள் (Karur & Nearby Areas)</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-800 to-brand-950 text-gold-400 flex items-center justify-center shadow-md group-hover:scale-105 transition">
+                        <i class="fa-solid fa-building-wheat text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="block font-bold text-lg sm:text-xl text-brand-950 leading-tight tracking-tight">NGK Karur</span>
+                        <span class="block text-xs font-semibold text-gold-600 uppercase tracking-wider">Real Estate</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+                    <a href="#home" class="hover:text-brand-800 transition">முகப்பு</a>
+                    <a href="#services" class="hover:text-brand-800 transition">சேவைகள்</a>
+                    <a href="#how-it-works" class="hover:text-brand-800 transition">எவ்வாறு செயல்படுகிறோம்</a>
+                    <a href="#areas" class="hover:text-brand-800 transition">சொத்துப் பிரிவுகள்</a>
+                    <a href="#contact" class="hover:text-brand-800 transition">தொடர்புக்கு</a>
+                </nav>
+
+                <!-- CTA Button & Mobile Menu Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="https://wa.me/916379828150?text=வணக்கம்%20NGK%20Karur%20Real%20Estate,%20எனக்கு%20சொத்து%20விவரங்கள்%20தேவை." target="_blank" rel="noopener"
+                       class="hidden sm:inline-flex items-center gap-2 bg-brand-800 hover:bg-brand-900 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-md hover:shadow-lg transition">
+                        <i class="fa-brands fa-whatsapp text-lg text-gold-400"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-5 space-y-2 shadow-lg">
+            <a href="#home" class="mobile-link block px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-800">முகப்பு (Home)</a>
+            <a href="#services" class="mobile-link block px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-800">சேவைகள் (Services)</a>
+            <a href="#how-it-works" class="mobile-link block px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-800">எவ்வாறு செயல்படுகிறோம் (Process)</a>
+            <a href="#areas" class="mobile-link block px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-800">சொத்துப் பிரிவுகள் (Areas)</a>
+            <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-800">தொடர்புக்கு (Contact)</a>
+            <div class="pt-2">
+                <a href="tel:6379828150" class="w-full flex items-center justify-center gap-2 bg-gold-500 text-brand-950 font-bold py-3 rounded-xl">
+                    <i class="fa-solid fa-phone"></i> அழைக்க: 6379828150
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-pattern text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-brand-950/60 via-transparent to-brand-950/80 pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28 relative z-10">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 bg-white/10 border border-gold-400/40 backdrop-blur-sm text-gold-300 text-xs sm:text-sm font-semibold px-4 py-1.5 rounded-full mb-6">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>நம்பகமான சொத்து ஆலோசனை மையம் • Karur</span>
+                </div>
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight mb-5">
+                    கரூர் மற்றும் சுற்றுவட்டாரப் பகுதிகளில் <span class="text-gold-400">நம்பகமான</span> ரியல் எஸ்டேட் சேவை
+                </h1>
+                <p class="text-emerald-100 text-base sm:text-lg leading-relaxed mb-8">
+                    வீட்டுமனைகள், வீடுகள், விவசாய நிலங்கள் மற்றும் வணிக இடங்களை வாங்கவும் விற்கவும் <strong>முன்பணம் எதுவுமின்றி</strong> (Zero Upfront Fee) நேரடி உரிமையாளர்களுடன் இணைந்து செயல்படுகிறோம். வெளிப்படையான விலை மற்றும் சரிபார்க்கப்பட்ட ஆவணங்களுடன் உங்கள் கனவு சொத்தை எளிதாக அடையுங்கள்.
+                </p>
+                
+                <!-- Action Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="tel:6379828150"
+                       class="inline-flex items-center justify-center gap-2.5 bg-gold-500 hover:bg-gold-400 text-brand-950 font-bold text-base px-7 py-4 rounded-xl shadow-lg shadow-brand-950/40 transition transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-phone-volume"></i>
+                        <span>சொத்து வாங்க / விற்க</span>
+                    </a>
+                    <a href="https://wa.me/916379828150?text=வணக்கம்%20NGK%20Karur%20Real%20Estate,%20நான்%20சொத்து%20வாங்க/விற்க%20தொடர்பு%20கொள்கிறேன்." target="_blank" rel="noopener"
+                       class="inline-flex items-center justify-center gap-2.5 bg-white/10 hover:bg-white/20 border border-white/25 backdrop-blur-sm text-white font-semibold text-base px-7 py-4 rounded-xl transition">
+                        <i class="fa-brands fa-whatsapp text-xl text-emerald-300"></i>
+                        <span>WhatsApp-ல் தொடர்பு கொள்ள</span>
+                    </a>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="grid grid-cols-3 gap-4 sm:gap-8 mt-12 pt-8 border-t border-white/15">
+                    <div>
+                        <p class="text-2xl sm:text-3xl font-extrabold text-gold-400">100%</p>
+                        <p class="text-xs sm:text-sm text-emerald-100 mt-1">வெளிப்படையான சேவை</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl sm:text-3xl font-extrabold text-gold-400">₹0</p>
+                        <p class="text-xs sm:text-sm text-emerald-100 mt-1">முன்பணம் / பட்டியல் கட்டணம்</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl sm:text-3xl font-extrabold text-gold-400">DTCP</p>
+                        <p class="text-xs sm:text-sm text-emerald-100 mt-1">சரிபார்க்கப்பட்ட ஆவணங்கள்</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust / Core Value Banner -->
+    <section class="bg-gold-50 border-b border-gold-200/70 py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-gold-500/20 text-gold-600 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-handshake text-lg"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-sm sm:text-base font-bold text-brand-950">நம்பிக்கைக்கு அடிப்படை (Our Core Promise)</h2>
+                        <p class="text-xs sm:text-sm text-slate-700">மறைமுகக் கட்டணங்கள் இல்லை • நேரடி உரிமையாளர் சந்திப்பு • பாதுகாப்பான பத்திரப்பதிவு</p>
+                    </div>
+                </div>
+                <a href="#contact" class="text-sm font-bold text-brand-800 hover:text-brand-950 inline-flex items-center gap-1.5 shrink-0">
+                    இலவச ஆலோசனை பெற <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Commission Model -->
+    <section id="services" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-gold-600">எங்கள் சேவைகள்</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-950 mt-2">நாங்கள் வழங்கும் ரியல் எஸ்டேட் சேவைகள்</h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-3">கரூர் மற்றும் அதன் சுற்றுவட்டாரங்களில் அனைத்து வகையான சொத்து பரிவர்த்தனைகளுக்கும் நம்பகமான வழிகாட்டுதல்.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-7 mb-12">
+                <!-- Service 1 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-7 hover:shadow-xl hover:border-brand-600/40 transition group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-100 text-brand-800 flex items-center justify-center text-2xl mb-5 group-hover:bg-brand-800 group-hover:text-gold-400 transition">
+                        <i class="fa-solid fa-house-chimney"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-950 mb-2">வீட்டுமனைகள் & வீடுகள்</h3>
+                    <p class="text-xs font-semibold text-gold-600 uppercase tracking-wide mb-3">Residential Plots & Houses</p>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        DTCP / RERA அங்கீகாரம் பெற்ற வீட்டுமனைகள், தனி வீடுகள், வில்லாக்கள் மற்றும் புதிய கட்டுமான வீடுகள் வாங்கவும் விற்கவும் உதவுகிறோம்.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-7 hover:shadow-xl hover:border-brand-600/40 transition group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-100 text-brand-800 flex items-center justify-center text-2xl mb-5 group-hover:bg-brand-800 group-hover:text-gold-400 transition">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-950 mb-2">விவசாய நிலங்கள் & தோட்டங்கள்</h3>
+                    <p class="text-xs font-semibold text-gold-600 uppercase tracking-wide mb-3">Agricultural & Farm Lands</p>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        தென்னைத் தோப்புகள், பாசன வசதி கொண்ட விவசாய நிலங்கள், பண்ணை வீடுகள் (Farm Houses) மற்றும் முதலீட்டு நிலங்களைத் தேர்வு செய்து தருகிறோம்.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-7 hover:shadow-xl hover:border-brand-600/40 transition group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-100 text-brand-800 flex items-center justify-center text-2xl mb-5 group-hover:bg-brand-800 group-hover:text-gold-400 transition">
+                        <i class="fa-solid fa-store"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-950 mb-2">வணிக இடங்கள் & வாடகை</h3>
+                    <p class="text-xs font-semibold text-gold-600 uppercase tracking-wide mb-3">Commercial Properties & Rentals</p>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        கடைகள், அலுவலக இடங்கள், கிடங்குகள் (Godowns), தொழிற்சாலை இடங்கள் மற்றும் வணிக ரீதியான வாடகை/லீஸ் இடங்களைப் பெற்றுத் தருகிறோம்.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Transparent Fee Structure Card -->
+            <div class="bg-gradient-to-br from-brand-900 to-brand-950 text-white rounded-3xl p-8 sm:p-10 shadow-xl relative overflow-hidden">
+                <div class="absolute right-0 top-0 w-64 h-64 bg-gold-500/10 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="relative z-10 grid lg:grid-cols-3 gap-8 items-center">
+                    <div class="lg:col-span-2">
+                        <span class="inline-block bg-gold-500/20 text-gold-300 text-xs font-bold px-3 py-1 rounded-full mb-3">வெளிப்படையான கட்டண விவரம்</span>
+                        <h3 class="text-2xl font-bold mb-3">முன்பணம் எதுவுமில்லை — ஒப்பந்தம் முடிந்த பிறகே சேவைக் கட்டணம்!</h3>
+                        <p class="text-emerald-100 text-sm sm:text-base leading-relaxed">
+                            ஆரம்ப ஆலோசனை, உங்கள் சொத்தை விற்பனைக்குப் பட்டியலிடுதல் (Listing) மற்றும் நேரடித் தளப் பார்வை (Site Visit) ஆகியவை <strong>முற்றிலும் இலவசம்</strong>. பரிவர்த்தனை வெற்றிகரமாக முடிந்து பத்திரப்பதிவு நடைபெறும் போது மட்டுமே நிலையான தரகு/சேவைக் கட்டணம் பெறப்படும்.
+                        </p>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-6 text-center">
+                        <i class="fa-solid fa-file-circle-check text-3xl text-gold-400 mb-3"></i>
+                        <p class="text-lg font-bold">இலவச ஆலோசனை</p>
+                        <p class="text-xs text-emerald-100 mt-1 mb-4">Zero Hidden Charges</p>
+                        <a href="#contact" class="block w-full bg-gold-500 hover:bg-gold-400 text-brand-950 font-bold text-sm py-3 rounded-xl transition">
+                            இப்போதே பதிவு செய்யவும்
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5-Step Process -->
+    <section id="how-it-works" class="py-16 sm:py-24 bg-slate-50 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-gold-600">எவ்வாறு செயல்படுகிறோம்</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-950 mt-2">எளிதான 5 படிகளில் சொத்து பரிவர்த்தனை</h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-3">சிக்கலற்ற, வெளிப்படையான மற்றும் பாதுகாப்பான வழிமுறை.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
+                <!-- Step 1 -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition relative">
+                    <span class="w-10 h-10 rounded-full bg-brand-800 text-gold-400 font-bold flex items-center justify-center text-sm mb-4">01</span>
+                    <h3 class="font-bold text-brand-950 mb-1.5">தேவையைத் தெரிவியுங்கள்</h3>
+                    <p class="text-xs font-semibold text-gold-600 mb-2">Share Requirement</p>
+                    <p class="text-xs text-slate-600 leading-relaxed">வாங்க அல்லது விற்க விரும்பும் சொத்தின் இடம், வகை மற்றும் பட்ஜெட்டைப் பகிரவும்.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition relative">
+                    <span class="w-10 h-10 rounded-full bg-brand-800 text-gold-400 font-bold flex items-center justify-center text-sm mb-4">02</span>
+                    <h3 class="font-bold text-brand-950 mb-1.5">சரிபார்க்கப்பட்ட பட்டியல்</h3>
+                    <p class="text-xs font-semibold text-gold-600 mb-2">Verified Options</p>
+                    <p class="text-xs text-slate-600 leading-relaxed">உங்கள் தேவைக்கு ஏற்ற சிறந்த மற்றும் நம்பகமான சொத்து விவரங்களைத் தேர்ந்தெடுத்து அனுப்புவோம்.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition relative">
+                    <span class="w-10 h-10 rounded-full bg-brand-800 text-gold-400 font-bold flex items-center justify-center text-sm mb-4">03</span>
+                    <h3 class="font-bold text-brand-950 mb-1.5">நேரடி தளப் பார்வை</h3>
+                    <p class="text-xs font-semibold text-gold-600 mb-2">Free Site Visit</p>
+                    <p class="text-xs text-slate-600 leading-relaxed">உங்களுக்கு விருப்பமான நேரத்தில் நேரில் சென்று இடத்தை இலவசமாகப் பார்வையிட ஏற்பாடு செய்வோம்.</p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition relative">
+                    <span class="w-10 h-10 rounded-full bg-brand-800 text-gold-400 font-bold flex items-center justify-center text-sm mb-4">04</span>
+                    <h3 class="font-bold text-brand-950 mb-1.5">ஆவண சரிபார்ப்பு</h3>
+                    <p class="text-xs font-semibold text-gold-600 mb-2">Verification & Deal</p>
+                    <p class="text-xs text-slate-600 leading-relaxed">உரிமையாளருடன் நேரடி விலை பேச்சு, வில்லங்கம் (EC) மற்றும் பட்டா சரிபார்ப்புக்கு உதவுவோம்.</p>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition relative sm:col-span-2 lg:col-span-1">
+                    <span class="w-10 h-10 rounded-full bg-gold-500 text-brand-950 font-bold flex items-center justify-center text-sm mb-4">05</span>
+                    <h3 class="font-bold text-brand-950 mb-1.5">பாதுகாப்பான பதிவு</h3>
+                    <p class="text-xs font-semibold text-gold-600 mb-2">Safe Registration</p>
+                    <p class="text-xs text-slate-600 leading-relaxed">சட்டப்பூர்வமாகப் பாதுகாப்பான பத்திரப்பதிவு மற்றும் சொத்து ஒப்படைப்பு வரை உடன் இருப்போம்.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Focus Areas in Karur -->
+    <section id="areas" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-gold-600">நாங்கள் செயல்படும் பகுதிகள்</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-950 mt-2">கரூர் மற்றும் சுற்றுவட்டாரப் பகுதிகள்</h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-3">கரூர் மாவட்டத்தின் முக்கிய வளர்ந்து வரும் பகுதிகளில் எங்கள் சேவை கிடைக்கிறது.</p>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-3 sm:gap-4 max-w-4xl mx-auto">
+                <span class="inline-flex items-center gap-2 bg-brand-50 border border-brand-200 text-brand-900 font-semibold text-sm px-5 py-2.5 rounded-full">
+                    <i class="fa-solid fa-location-dot text-gold-600"></i> கரூர் டவுன் (Karur Town)
+                </span>
+                <span class="inline-flex items-center gap-2 bg-brand-50 border border-brand-200 text-brand-900 font-semibold text-sm px-5 py-2.5 rounded-full">
+                    <i class="fa-solid fa-location-dot text-gold-600"></i> வெங்கமேடு (Vengamedu)
+                </span>
+                <span class="inline-flex items-center gap-2 bg-brand-50 border border-brand-200 text-brand-900 font-semibold text-sm px-5 py-2.5 rounded-full">
+                    <i class="fa-solid fa-location-dot text-gold-600"></i> தாந்தோணிமலை (Thanthonimalai)
+                </span>
+                <span class="inline-flex items-center gap-2 bg-brand-50 border border-brand-200 text-brand-900 font-semibold text-sm px-5 py-2.5 rounded-full">
+                    <i class="fa-solid fa-location-dot text-gold-600"></i> புலியூர் (Puliyur)
+                </span>
+                <span class="inline-flex items-center gap-2 bg-brand-50 border border-brand-200 text-brand-900 font-semibold text-sm px-5 py-2.5 rounded-full">
+                    <i class="fa-solid fa-location-dot text-gold-600"></i> அரவக்குறிச்சி (Aravakurichi)
+                </span>
+                <span class="inline-flex items-center gap-2 bg-brand-50 border border-brand-200 text-brand-900 font-semibold text-sm px-5 py-2.5 rounded-full">
+                    <i class="fa-solid fa-location-dot text-gold-600"></i> குளித்தலை (Kulithalai)
+                </span>
+                <span class="inline-flex items-center gap-2 bg-brand-50 border border-brand-200 text-brand-900 font-semibold text-sm px-5 py-2.5 rounded-full">
+                    <i class="fa-solid fa-location-dot text-gold-600"></i> பள்ளப்பட்டி (Pallapatti)
+                </span>
+                <span class="inline-flex items-center gap-2 bg-brand-50 border border-brand-200 text-brand-900 font-semibold text-sm px-5 py-2.5 rounded-full">
+                    <i class="fa-solid fa-location-dot text-gold-600"></i> வேலாயுதம்பாளையம் (Velayuthampalayam)
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead / Inquiry Form Section -->
+    <section id="contact" class="py-16 sm:py-24 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-5 gap-10 items-start">
+                <!-- Left Info Column -->
+                <div class="lg:col-span-2 space-y-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-gold-600">தொடர்புக்கு</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-950 mt-2">இலவச ஆலோசனை / சொத்து பதிவு</h2>
+                        <p class="text-slate-600 text-sm sm:text-base mt-3 leading-relaxed">
+                            உங்கள் சொத்தை விற்கவோ, புதிய இடம் வாங்கவோ கீழே உள்ள படிவத்தைப் பூர்த்தி செய்யவும். உங்கள் தகவல் நேரடியாக எங்கள் WhatsApp எண்ணிற்கு அனுப்பப்படும்.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <a href="tel:6379828150" class="flex items-start gap-4 bg-white p-4 rounded-2xl border border-slate-200 hover:border-brand-600 transition shadow-sm">
+                            <div class="w-11 h-11 rounded-xl bg-brand-100 text-brand-800 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold text-slate-500">தொலைபேசி எண் (Call / WhatsApp)</p>
+                                <p class="text-base font-bold text-brand-950 mt-0.5">+91 63798 28150</p>
+                            </div>
+                        </a>
+
+                        <a href="mailto:ngkpropertyconsultant@gmail.com" class="flex items-start gap-4 bg-white p-4 rounded-2xl border border-slate-200 hover:border-brand-600 transition shadow-sm">
+                            <div class="w-11 h-11 rounded-xl bg-brand-100 text-brand-800 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold text-slate-500">மின்னஞ்சல் (Email)</p>
+                                <p class="text-sm sm:text-base font-bold text-brand-950 mt-0.5 break-all">ngkpropertyconsultant@gmail.com</p>
+                            </div>
+                        </a>
+
+                        <div class="flex items-start gap-4 bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
+                            <div class="w-11 h-11 rounded-xl bg-brand-100 text-brand-800 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-map-location-dot"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold text-slate-500">இடம் (Location)</p>
+                                <p class="text-sm sm:text-base font-bold text-brand-950 mt-0.5">கரூர் மற்றும் சுற்றுவட்டாரப் பகுதிகள்</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Form Column -->
+                <div class="lg:col-span-3 bg-white rounded-3xl p-6 sm:p-9 border border-slate-200 shadow-lg">
+                    <form id="whatsapp-form" class="space-y-5">
+                        <!-- Action Type -->
+                        <div>
+                            <label class="block text-sm font-bold text-slate-800 mb-2">நீங்கள் விரும்புவது (Requirement Type)</label>
+                            <div class="grid grid-cols-3 gap-3">
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="intent" value="வாங்க (Buy)" checked class="peer sr-only">
+                                    <div class="text-center py-2.5 px-2 rounded-xl border border-slate-200 text-xs sm:text-sm font-semibold text-slate-600 peer-checked:bg-brand-800 peer-checked:text-white peer-checked:border-brand-800 transition">
+                                        வாங்க (Buy)
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="intent" value="விற்க (Sell)" class="peer sr-only">
+                                    <div class="text-center py-2.5 px-2 rounded-xl border border-slate-200 text-xs sm:text-sm font-semibold text-slate-600 peer-checked:bg-brand-800 peer-checked:text-white peer-checked:border-brand-800 transition">
+                                        விற்க (Sell)
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="intent" value="வாடகை (Rent)" class="peer sr-only">
+                                    <div class="text-center py-2.5 px-2 rounded-xl border border-slate-200 text-xs sm:text-sm font-semibold text-slate-600 peer-checked:bg-brand-800 peer-checked:text-white peer-checked:border-brand-800 transition">
+                                        வாடகை (Rent)
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="name" class="block text-sm font-semibold text-slate-700 mb-1.5">உங்கள் பெயர் (Name) *</label>
+                                <input type="text" id="name" required placeholder="உதா: கார்த்திக்"
+                                       class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-600 focus:border-brand-600 outline-none text-sm">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-semibold text-slate-700 mb-1.5">மொபைல் எண் (Phone) *</label>
+                                <input type="tel" id="phone" required placeholder="உதா: 9876543210"
+                                       class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-600 focus:border-brand-600 outline-none text-sm">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="propertyType" class="block text-sm font-semibold text-slate-700 mb-1.5">சொத்தின் வகை (Property Type)</label>
+                                <select id="propertyType"
+                                        class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-600 focus:border-brand-600 outline-none text-sm bg-white">
+                                    <option value="வீட்டுமனை (Residential Plot)">வீட்டுமனை (Residential Plot)</option>
+                                    <option value="தனி வீடு (Independent House)">தனி வீடு (Independent House)</option>
+                                    <option value="விவசாய நிலம் / தோட்டம் (Agri Land)">விவசாய நிலம் / தோட்டம் (Agri Land)</option>
+                                    <option value="வணிக இடம் / கடை (Commercial)">வணிக இடம் / கடை (Commercial)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="area" class="block text-sm font-semibold text-slate-700 mb-1.5">விரும்பும் பகுதி (Preferred Area)</label>
+                                <input type="text" id="area" placeholder="உதா: தாந்தோணிமலை, வெங்கமேடு"
+                                       class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-600 focus:border-brand-600 outline-none text-sm">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="details" class="block text-sm font-semibold text-slate-700 mb-1.5">பட்ஜெட் / கூடுதல் விவரங்கள் (Budget & Details)</label>
+                            <textarea id="details" rows="3" placeholder="உங்கள் பட்ஜெட் அல்லது சொத்தின் அளவு போன்ற விவரங்களை எழுதவும்..."
+                                      class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-600 focus:border-brand-600 outline-none text-sm resize-none"></textarea>
+                        </div>
+
+                        <button type="submit"
+                                class="w-full flex items-center justify-center gap-2.5 bg-brand-800 hover:bg-brand-900 text-white font-bold py-4 rounded-xl shadow-md hover:shadow-lg transition text-base">
+                            <i class="fa-brands fa-whatsapp text-xl text-gold-400"></i>
+                            <span>WhatsApp வழியாக அனுப்பவும்</span>
+                        </button>
+                    </form>
+
+                    <!-- Inline Confirmation Message (No alert) -->
+                    <div id="form-success" class="hidden mt-5 bg-emerald-50 border border-emerald-200 text-emerald-900 rounded-xl p-4 text-sm flex items-start gap-3">
+                        <i class="fa-solid fa-circle-check text-emerald-600 text-lg mt-0.5"></i>
+                        <div>
+                            <p class="font-bold">நன்றி! உங்கள் விவரங்கள் WhatsApp-ல் திறக்கப்படுகின்றன.</p>
+                            <p class="text-xs text-emerald-700 mt-1">ஏதேனும் சிரமம் இருந்தால் நேரடியாக 6379828150 என்ற எண்ணில் அழைக்கவும்.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-950 text-emerald-100 pt-14 pb-24 sm:pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-white/10">
+                <div class="lg:col-span-2">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-gold-500 text-brand-950 flex items-center justify-center">
+                            <i class="fa-solid fa-building-wheat text-lg"></i>
+                        </div>
+                        <span class="font-bold text-xl text-white">NGK Karur Real Estate</span>
+                    </div>
+                    <p class="text-sm text-emerald-200/80 max-w-md leading-relaxed">
+                        கரூர் மற்றும் சுற்றுவட்டாரப் பகுதிகளில் வீட்டுமனைகள், வீடுகள், விவசாய நிலங்கள் மற்றும் வணிக இடங்களுக்கான நம்பகமான மற்றும் வெளிப்படையான ரியல் எஸ்டேட் ஆலோசனை மையம்.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4 text-sm uppercase tracking-wider">விரைவு இணைப்புகள்</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-gold-400 transition">முகப்பு (Home)</a></li>
+                        <li><a href="#services" class="hover:text-gold-400 transition">சேவைகள் (Services)</a></li>
+                        <li><a href="#how-it-works" class="hover:text-gold-400 transition">5 படிகள் (Process)</a></li>
+                        <li><a href="#areas" class="hover:text-gold-400 transition">பகுதிகள் (Areas)</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4 text-sm uppercase tracking-wider">தொடர்புக்கு</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li>
+                            <a href="tel:6379828150" class="hover:text-gold-400 transition flex items-center gap-2">
+                                <i class="fa-solid fa-phone text-gold-400"></i> 6379828150
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:ngkpropertyconsultant@gmail.com" class="hover:text-gold-400 transition flex items-center gap-2 break-all">
+                                <i class="fa-solid fa-envelope text-gold-400"></i> ngkpropertyconsultant@gmail.com
+                            </a>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-location-dot text-gold-400 mt-1"></i>
+                            <span>கரூர் மற்றும் சுற்றுவட்டாரப் பகுதிகள்</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-6 text-center text-xs text-emerald-200/60">
+                &copy; <span id="year">2026</span> NGK Karur Real Estate. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Quick-Action Buttons (Mobile Friendly) -->
+    <div class="fixed bottom-4 right-4 z-50 flex flex-col gap-3 sm:hidden">
+        <a href="tel:6379828150" aria-label="Call Now"
+           class="w-14 h-14 rounded-full bg-gold-500 text-brand-950 shadow-xl flex items-center justify-center text-xl hover:scale-105 transition">
+            <i class="fa-solid fa-phone"></i>
+        </a>
+        <a href="https://wa.me/916379828150?text=வணக்கம்%20NGK%20Karur%20Real%20Estate,%20எனக்கு%20சொத்து%20விவரங்கள்%20தேவை." target="_blank" rel="noopener" aria-label="WhatsApp"
+           class="w-14 h-14 rounded-full bg-emerald-600 text-white shadow-xl flex items-center justify-center text-2xl hover:scale-105 transition">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- JavaScript for Interactivity -->
+    <script>
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // WhatsApp Lead Form Submission
+        const form = document.getElementById('whatsapp-form');
+        const successMsg = document.getElementById('form-success');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const intent = document.querySelector('input[name="intent"]:checked').value;
+            const name = document.getElementById('name').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const propertyType = document.getElementById('propertyType').value;
+            const area = document.getElementById('area').value.trim() || 'குறிப்பிடப்படவில்லை';
+            const details = document.getElementById('details').value.trim() || 'குறிப்பிடப்படவில்லை';
+
+            const message = 
+`வணக்கம் NGK Karur Real Estate!
+நான் *${intent}* விரும்புகிறேன்.
+
+பெயர்: ${name}
+தொலைபேசி: ${phone}
+சொத்து வகை: ${propertyType}
+விரும்பும் பகுதி: ${area}
+பட்ஜெட் / விவரங்கள்: ${details}`;
+
+            const whatsappUrl = `https://wa.me/916379828150?text=${encodeURIComponent(message)}`;
+            
+            successMsg.classList.remove('hidden');
+            window.open(whatsappUrl, '_blank', 'noopener');
+        });
+    </script>
+</body>
+</html>
